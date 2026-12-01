@@ -1,1 +1,98 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOUQNA | سوقنا</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6fa;color:#172033}
+header{background:#101d36;color:white;padding:22px 15px;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{color:#cbd5e1}
+nav{background:#fff;padding:13px;text-align:center;box-shadow:0 2px 8px #ddd}
+nav a{color:#172033;text-decoration:none;margin:8px;font-weight:bold}
+.hero{padding:35px 20px;text-align:center;background:#172d50;color:white}
+.hero h2{font-size:27px}
+.hero p{color:#dbeafe}
+button{background:#13a66b;color:white;border:0;border-radius:9px;padding:12px 20px;font-size:16px;cursor:pointer}
+section{padding:22px 15px}
+h2{text-align:center}
+.categories,.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.item,.product{background:white;padding:17px;border-radius:13px;text-align:center;box-shadow:0 2px 8px #ddd}
+.item{font-weight:bold}
+.product img{width:100%;height:115px;object-fit:contain}
+.price{color:#07945e;font-weight:bold}
+footer{background:#101d36;color:white;text-align:center;padding:25px}
+@media(min-width:650px){.categories,.products{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1>🛒 SOUQNA</h1>
+<p>سوقنا الإلكتروني - كل ما تحتاجه من الإلكترونيات</p>
+</header>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#categories">الأقسام</a>
+<a href="#products">المنتجات</a>
+</nav>
+<div class="hero" id="home">
+<h2>أهلاً بك في سوقنا</h2>
+<p>اكتشف أحدث الإلكترونيات بأسعار مناسبة</p>
+<button onclick="document.getElementById('products').scrollIntoView()">تسوق الآن</button>
+</div>
+<section id="categories">
+<h2>أقسام المتجر</h2>
+<div class="categories">
+<div class="item">📱 الهواتف</div>
+<div class="item">🎧 السماعات</div>
+<div class="item">⌚ الساعات الذكية</div>
+<div class="item">🔌 الإكسسوارات</div>
+</div>
+</section>
+<section id="products">
+<h2>منتجاتنا</h2>
+<div class="products">
+<div class="product">
+<div style="font-size:55px">🎧</div>
+<h3>سماعة لاسلكية</h3>
+<p class="price">السعر: يُحدد عند الطلب</p>
+<button onclick="order('سماعة لاسلكية')">اطلب الآن</button>
+</div>
+<div class="product">
+<div style="font-size:55px">⌚</div>
+<h3>ساعة ذكية</h3>
+<p class="price">السعر: يُحدد عند الطلب</p>
+<button onclick="order('ساعة ذكية')">اطلب الآن</button>
+</div>
+<div class="product">
+<div style="font-size:55px">📱</div>
+<h3>إكسسوارات هاتف</h3>
+<p class="price">السعر: يُحدد عند الطلب</p>
+<button onclick="order('إكسسوارات هاتف')">اطلب الآن</button>
+</div>
+<div class="product">
+<div style="font-size:55px">🔌</div>
+<h3>شاحن سريع</h3>
+<p class="price">السعر: يُحدد عند الطلب</p>
+<button onclick="order('شاحن سريع')">اطلب الآن</button>
+</div>
+</div>
+</section>
+<footer>
+<h3>SOUQNA | سوقنا</h3>
+<p>تسوق بسهولة، واختر ما يناسبك</p>
+<p>التوصيل متاح داخل العراق</p>
+</footer>
+<script>
+function order(product){
+const phone="07XXXXXXXXX";
+const message=encodeURIComponent("مرحباً، أريد طلب: "+product);
+window.open("https://wa.me/964"+phone.substring(1)+"?text="+message,"_blank");
+}
+</script>
+</body>
+</html>
+
