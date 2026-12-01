@@ -87,10 +87,11 @@ footer{background:#101d36;color:white;text-align:center;padding:25px}
 <p>التوصيل متاح داخل العراق</p>
 </footer>
 <script>
-
 function order(product){
-  const phone="9647858251994";
-  const message=encodeURIComponent("مرحباً، أريد طلب: "+product);
-  window.open("https://wa.me/"+phone+"?text="+message,"_blank");
+const phone="7858251994";
+const message=encodeURIComponent("مرحباً، أريد طلب: "+product);
+window.open("https://wa.me/964"+phone.substring(1)+"?text="+message,"_blank");
 }
-
+</script>
+</body>
+</html>
